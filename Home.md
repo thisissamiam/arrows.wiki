@@ -1,6 +1,6 @@
 Welcome to the arrows wiki!
 
-- Printing
+- [Printing](url)
 
 - Loops
 
@@ -19,6 +19,3 @@ Welcome to the arrows wiki!
 - Terminal Output Changing
 
 - Booleans
-
-
-# what else should i have?
