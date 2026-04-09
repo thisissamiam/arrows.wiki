@@ -1,6 +1,6 @@
 Welcome to the arrows wiki!
 
-- [Printing](url)
+- [Printing](https://github.com/thisissamiam/arrows/wiki/Printing)
 
 - Loops
 
