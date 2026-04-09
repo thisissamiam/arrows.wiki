@@ -5,3 +5,11 @@ When printing, two things are needed. The amount of >'s (right arrows) is the va
 * 2 dots: Uppercase Letters
 * 3 dots: Numbers
 * 4 dots: Symbols
+
+Examples
+* >. would output a
+* >>. would output b
+* >.. would output A
+* >>.. would output B
+* >... would output 1
+* >>... would output 2
